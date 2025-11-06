@@ -1,0 +1,7 @@
+export AZ_TENANT_ID="az-tenant-id"
+export OIDC_CLIENT_ID="oidc-client-id"
+export OIDC_CLIENT_SECRET="oidc-client-secret"
+export OIDC_ISSUER="https://login.microsoftonline.com/${AZ_TENANT_ID}/v2.0"
+export OIDC_REDIRECT_URI="http://localhost:8000/auth/callback"
+export SESSION_SECRET="randomly-genearted-secret--see-Makefile"
+

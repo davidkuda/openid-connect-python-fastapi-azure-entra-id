@@ -1,0 +1,27 @@
+<html>
+  <head>
+    <style>
+      body {
+        margin: 10em;
+      }
+      button {
+        padding: 1em 4em;
+        background-color: hotpink;
+        border: none;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>OpenID Connect Demo</h1>
+    {% if user %}
+    <p>hello user {{ user.email }}</p>
+    <p>your sub is {{ user.sub }}</p>
+    <a href="/me"><button>me</button></a>
+    <a href="/logout"><button>logout</button></a>
+    {% else %}
+    <a href="/login"><button>login</button></a>
+    {% endif %}
+  </body>
+</html>
